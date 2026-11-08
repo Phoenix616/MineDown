@@ -41,10 +41,11 @@
             <timezone>UTC+01:00</timezone>
             <properties>
                 <avatar>https://phoenix616.dev/favicon.ico</avatar>
+                <codeberg>Phoenix616</codeberg>
                 <github>Phoenix616</github>
                 <fediverse>https://crafter.social/@phoenix616</fediverse>
                 <mastodon>https://mastodon.de/@the_moep</mastodon>
-                <matrix>@Moep:matrix.org</matrix>
+                <matrix>@Moep:moep.social</matrix>
                 <donate>https://tip.phoenix616.dev</donate>
             </properties>
         </developer>
